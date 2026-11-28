@@ -1,5 +1,7 @@
 # Modular Hadamard matrices at every order divisible by four for moduli 17 and 19
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#further-modular-hadamard-results). The related active repository addresses [Kuperberg’s Conjecture 5.1](https://github.com/4ndrxxs/kuperberg-modular-hadamard).
+
 For each modulus $m$ in $\{17,19\}$ and every natural number $k$, there is a $4k$ by $4k$ integer sign matrix $H$ with $HH^{\mathsf T} \equiv 4kI \pmod m$. This includes every positive multiple of four and the empty matrix at $k=0$. The proofs verify finite starting matrices and extend them along arithmetic progressions.
 
 | Modulus | Lean theorem | Read the proof |
